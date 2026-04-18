@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LoanMeri.API/LoanMeri.API.csproj" />
+    <Project Path="src/LoanMeri.Application/LoanMeri.Application.csproj" />
+    <Project Path="src/LoanMeri.Domain/LoanMeri.Domain.csproj" />
+    <Project Path="src/LoanMeri.Infrastructure/LoanMeri.Infrastructure.csproj" />
+  </Folder>
+</Solution>

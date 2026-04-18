@@ -1,0 +1,67 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+*.suopid
+*.lock
+.lock
+project.lock.json
+project.fragment.lock.json
+artifacts/
+_Pvt_Extensions/
+Packages/
+msbuild.bin.log
+*.pidb
+*.userprefs
+*.usertasks
+*.log
+.vs/
+*.nupkg
+*.dsStore
+Thumbs.db
+
+# NuGet
+*.nuget.props
+*.nuget.targets
+project.nuget.cache
+project.assets.json
+project.assets.cache
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr]/
+
+# IDE
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.userprefs
+
+# Logs
+logs/
+*.log
+
+# Development settings (secrets)
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+
+# Test results
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
